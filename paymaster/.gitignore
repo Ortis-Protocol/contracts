@@ -1,0 +1,11 @@
+# Foundry build artifacts and dependency sources - never commit these.
+lib/
+out/
+cache/
+
+# Foundry broadcast/tx receipts from local script runs (contains no secrets,
+# but is machine-local noise, not source).
+broadcast/
+
+.env
+.env.local

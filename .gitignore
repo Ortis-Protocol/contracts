@@ -1,0 +1,12 @@
+node_modules
+artifacts
+cache
+out
+lib
+broadcast
+typechain-types
+.env
+.env.*
+!.env.example
+*.zkey
+zkeys/

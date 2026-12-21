@@ -1,0 +1,87 @@
+{
+  "network": "base",
+  "chainId": 8453,
+  "deployedAt": "2026-06-08T14:44:08.648Z",
+  "deployer": "0x400679C76c1a49e8b8327F6E030a5A9Ae7940f4E",
+  "addresses": {
+    "attesterNFT": "0x79B837b269f3EB3FB1c5856fE1E21675F05a3aFb",
+    "citizenNFT": "0x7eF8308129C47E31415BEfC210aCEbD8ae6861BB",
+    "gatekeeper": "0xc767fa3bbd9f0934Fb419137d7b6506E44105f74",
+    "voiceCreditProxy": "0x5b358A77E89FF3d699607b4fC235b381d67f3d05",
+    "maci": "0x76e0097D2F1e0D747B3dd58622c76b278e2f587a",
+    "verifier": "0x6682A865C9e2cAAC89DAAAdf25e15bc90db482D8",
+    "vkRegistry": "0xd6EF1Ad8cCAFC41bf025efe620e27d8CF18B91ED",
+    "poseidonT3": "0x5F5e499Dc1872c2Ce19a4b50cd10f680e78E3Ba3",
+    "poseidonT4": "0x71f05e914Aa4E8Bc19c0c98073e5B0a59b2Ef0C6",
+    "poseidonT5": "0xf076977DBa20db18328f1a8E7aeE9A207d3E8207",
+    "poseidonT6": "0xC6a65aE90Aec79cB14a287092EB4709612860997",
+    "pollFactory": "0x604B8b61488e02b2EEeeB4993825afD436D526fE",
+    "messageProcessorFactory": "0x34EDb8C26cc759D3e63C2580323eDcB0A136dAAb",
+    "tallyFactory": "0xC6351B4470CE0C1fab41b45a902554A8040Df463",
+    "timelock": "0xc93032B37Fb9409996a943978fFE26852B1c4368",
+    "maciAttesterGovernor": "0xCd3b0feEE7C7dAEf7976A46627E5a6fE310A4F91",
+    "coordinator": "0x5e6528D22283Daf1E4340B39d48a4D3CeaDC184C",
+    "maciAttesterGovernor_archived_2026-05-07T21-05-08-322Z": "0x3B13913efe6E8bAACeE51f98cc83892320445c2e",
+    "timelock_archived_2026-05-07T21-05-08-322Z": "0x62a32e9933790a5063AB5545012a7F8c307a2e4A",
+    "vkRegistry_archived_2026-05-08T15-42-39-576Z": "0x585AAbaAE0CfAD7d11EbF89f470B03135BF88e38",
+    "maciAttesterGovernor_archived_2026-05-08T15-43-19-369Z": "0xc637C95623837319584aA1a2fCb54C7BFDe315A6",
+    "timelock_archived_2026-05-08T15-43-19-369Z": "0x6C5dc64eB88D6Dcd8807965c4F2Df38661B777dF",
+    "maciAttesterGovernor_archived_2026-05-08T16-52-16-383Z": "0xE7123B3190f42914b92045308687AF49Cc3d9d6F",
+    "timelock_archived_2026-05-08T16-52-16-383Z": "0xA4E366bF1Ce6BE74b6965f89E5513a5c42bcd892",
+    "vkRegistry_archived_2026-05-08T20-57-40-481Z": "0x26Eddb1d4c45e7cA516B54Ed4105e252cc608BAc",
+    "maciAttesterGovernor_archived_2026-05-08T20-58-02-041Z": "0x11ed03Db610c88b010FfE38B13142D3657f2E84f",
+    "timelock_archived_2026-05-08T20-58-02-042Z": "0x41FC07b94070aA7319516C7f193Cca05D06Ee28b",
+    "maciAttesterGovernor_archived_2026-05-09T08-22-05-735Z": "0x61E89990225114b941A23cD2a0864C52ddc1E60B",
+    "timelock_archived_2026-05-09T08-22-05-736Z": "0xc50C8E2d7b8d13169aB2FAcb5000004d8Eb28465",
+    "attesterNFT_archived_2026-05-23T19-13-01-055Z": "0xa06F09Cb406880512326318fbC09Cdb28631DA73",
+    "citizenNFT_archived_2026-05-23T19-13-01-061Z": "0xe2d39ffd2ee0Ccd753486047AEBec031F334b5b7",
+    "gatekeeper_archived_2026-05-23T19-13-01-061Z": "0xbf79Fc06C304058cA77Bb718b21D183843e6c8ee",
+    "timelock_archived_2026-05-23T19-13-01-061Z": "0xD1d6d0c8fd4D232D810FF920c802d748537E14Fe",
+    "maciAttesterGovernor_archived_2026-05-23T19-13-01-061Z": "0x5983F6300bCE3D9C1336a858Bd73F259bB8330F3",
+    "maci_archived_2026-05-24T14-12-29-491Z": "0x2922e42945a10d1F765E3f9Cab136421d4556D30",
+    "timelock_archived_2026-05-24T14-12-29-491Z": "0xe8B8149F9373a56F55112e5Fc867E58308D014c1",
+    "maciAttesterGovernor_archived_2026-05-24T14-12-29-491Z": "0xb5333aFf2A0015aF0d58C0f92c826Fc503e63177",
+    "gatekeeper_archived_2026-06-08T14-44-08-643Z": "0xcf12E8da5f7599dd9162e07388715bBa11739F2e",
+    "maci_archived_2026-06-08T14-44-08-643Z": "0xEbcF0628c987B34cf2C2261aCe7b2F92f664492E",
+    "timelock_archived_2026-06-08T14-44-08-643Z": "0xB297f779ffBE41689Ce35927AEFC415B00abf8E0",
+    "maciAttesterGovernor_archived_2026-06-08T14-44-08-643Z": "0xffCeE774e226f354f261B5Cd264ce1325385A926"
+  },
+  "parameters": {
+    "stateTreeDepth": 14,
+    "intStateTreeDepth": 5,
+    "messageTreeDepth": 9,
+    "messageTreeSubDepth": 2,
+    "voteOptionTreeDepth": 3,
+    "messageBatchSize": 25,
+    "mode": "NON_QV",
+    "votingPeriod": 3600,
+    "quorumPercentage": 10,
+    "tallyGracePeriod": 604800,
+    "timelockMinDelay": 3600,
+    "coordinatorPubKey": {
+      "x": "17750760918337237068203925046126855078152981024548838042861633066128051663100",
+      "y": "8008521168745136880197848799504037322059936483887225034222289791088387810436"
+    },
+    "quorumAbsolute": 2,
+    "citizenNftThresholds": {
+      "attestation": {
+        "attester": 1,
+        "citizen": 1
+      },
+      "revocation": {
+        "attester": 1,
+        "citizen": 1
+      },
+      "rejection": {
+        "attester": 1,
+        "citizen": 1
+      }
+    },
+    "attesterNftThresholds": {
+      "signatures": 2,
+      "rejections": 2
+    },
+    "initialOwner": "0x400679C76c1a49e8b8327F6E030a5A9Ae7940f4E"
+  },
+  "maciDeployBlock": 47070186
+}

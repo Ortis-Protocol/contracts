@@ -1,0 +1,27 @@
+{
+  "chainId": 100,
+  "deployedAt": "2026-08-15",
+  "NetizenVerifyingPaymaster": {
+    "address": "0x11ed03Db610c88b010FfE38B13142D3657f2E84f",
+    "entryPoint": "0x0000000071727De22E5E9d8BAf0edAc6f37da032",
+    "owner": "0x3A08c86Efc5ff38CC35d850F1D4d564e497bFDEa",
+    "ownerNote": "Attester Safe — the deployer EOA renounced by transferOwnership in the deploy sequence; deposit()/stake top-ups are permissionless, withdrawals are Safe-only",
+    "sponsorSigner": "0x218B0a592f2078Aa542d7B981638595DF6bA8bF7",
+    "sponsorSignerNote": "unfunded by design — its key signs vouchers off-chain; the paymaster's EntryPoint deposit pays gas",
+    "stakeWei": "100000000000000000",
+    "unstakeDelaySec": 86400,
+    "initialDepositWei": "300000000000000000",
+    "deployTx": "0x59c99dacda65a6ab6707cb074693bfa59184a3f1775ac66b5c4be8682cabadce",
+    "stakeTx": "0x4b82ed7122f2586fabf581429a72fefbe509647be720db76a4780456e6520316",
+    "depositTx": "0x5340eb34c2ad57985df3a72f44b6f909f2841dfacad693aaef263b66b13d58ef",
+    "transferOwnershipTx": "0x98751d744e4b7db02bef9a187fa026fba8ad26df45cb1859c2383a76d13e0e3f"
+  },
+  "firstLiveGaslessUserOp": {
+    "note": "C-1 closed in production: a member Kernel v3.1 account deployed counterfactually inside its own first sponsored operation; the paymaster paid all gas against the real EntryPoint v0.7",
+    "smartAccount": "0x2fB72204b70767E23a4f6EF5Bbc83FBE99D3E273",
+    "userOpHash": "0x3c4b21c26c1acdb2eac55bfe8d164c903b6c4926bc313c67266a666bff8ce09e",
+    "tx": "0x3fafb6474f3b3a45aa25f5968fda5e03cf3989d5ad5e1a2cae93dc93f347c5ca",
+    "block": 47734296,
+    "actualGasCostWei": "371641259487960"
+  }
+}
